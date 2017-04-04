@@ -1,9 +1,9 @@
-#Linux Commands for 
+##Linux Commands for 
 
-    #Who  whoami
+    Who  whoami
 
-    #where pwd
+    where pwd
 
-    #what ls
+    what ls
 
-    #navigation cd
+    navigation cd
