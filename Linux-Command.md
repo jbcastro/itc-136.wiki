@@ -1,9 +1,11 @@
-##Linux Commands for 
+# Linux Commands for 
 
-    Who  whoami
+## whoami tells me which user I am logged in as (who)
 
-    where pwd
+## pwd stands for print working directory and tells me where I am (where)
 
-    what ls
+## ls Tells me which files are in the directory (what
 
-    navigation cd
+## cd allows me to change to other directories (navigation)
+ 
+## what time is it on the machine (when)
