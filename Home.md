@@ -1,5 +1,5 @@
 # ITC-136: Intro to Linux
-![](http://d3gnp09177mxuh.cloudfront.net/tech-page-images/linux.png)
+![](http://linuxbrew.sh/images/linuxbrew-256x256.png)
 
 
 
