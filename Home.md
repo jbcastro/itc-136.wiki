@@ -1,4 +1,7 @@
 # ITC-136: Intro to Linux
+
+This is the home page for my work in ITC 136
+
 ![](http://linuxbrew.sh/images/linuxbrew-256x256.png)
 
 
