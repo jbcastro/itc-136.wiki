@@ -4,7 +4,6 @@ This documents how to install Ubuntu on a VM.
 
 2. 
 
-![](https://raw.githubusercontent.com/jbcastro/itc-136/master/vm1.png)
 
 ![](https://raw.githubusercontent.com/jbcastro/itc-136/master/wm2.png)
 
