@@ -12,7 +12,7 @@ PHP, Phython, Bash scripting
 
 ## Markup Language
 
-HTML, uses tags like < body> < H1>helloworld</ H1></ body>
+HTML, uses tags like `<body> <H1>helloworld</H1></body>`
 
 ## Markdown Language
 
