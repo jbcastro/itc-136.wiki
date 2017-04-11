@@ -1,5 +1,7 @@
 Zypper Install ____
+
 apt-get Install ___
+
 yum Install ___
 
 # Zypper
