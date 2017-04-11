@@ -27,3 +27,11 @@ Dev or cutting edge or bleeding edge. It has all the latest technology but the t
 ## Suse
 
 Desktop and Server integration. You pay them for source and support. Open source version is called open suse.
+
+# BSD
+
+Free BSD was released in 1993. There's also NetBSD and OpenBSD. Famous for being security-centric. CHRooting and BSD jails.
+
+# Linux and BSD
+
+Android runs on Linux, OSX runs on BSD
