@@ -13,4 +13,6 @@ This is the home page for my work in ITC 136
 
 [[Ubuntu Install]]
 
-[[4 11 17]]
+[[Kernels]]
+
+[[History of Linux]]
