@@ -10,4 +10,20 @@ In 1991 Linus made Linux from Minix (version of Unix) but it still was difficult
 
 ## Ubuntu
 
-Extremely user friendly (for Linux). Comes from Debian which philosophy is militantly free tech support. Debian is non commercial however Ubuntu is owned by Cononical
+Extremely user friendly (for Linux). Comes from Debian which philosophy is militantly free tech support. Debian is non commercial however Ubuntu is owned by Cononical.
+
+## Red Hat
+
+Licenses that comes with tech support.
+
+## Centos
+
+Just like Red Hat but it doesn't come with license/tech support.
+
+## Fedora
+
+Dev or cutting edge or bleeding edge. It has all the latest technology but the trade off is stability.
+
+## Suse
+
+Desktop and Server integration. You pay them for source and support. Open source version is called open suse.
