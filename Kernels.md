@@ -1,11 +1,17 @@
-Hardware-anything physical
+# Hardware
 
-OS-drivers/system calls "libraries"
+anything physical
 
-Applications
+# OS
 
-User Interface
+drivers/system calls "libraries"
 
-Kernel-CPU time processed/calculated, memory allocation, processes, additional resources
+# Applications
 
-    Micro Kernels, Monolithic Kernel which Linux uses
+# User Interface
+
+# Kernel
+
+CPU time processed/calculated, memory allocation, processes, additional resources
+
+## Micro Kernels, Monolithic Kernel which Linux uses
