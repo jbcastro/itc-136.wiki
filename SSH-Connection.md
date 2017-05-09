@@ -3,6 +3,7 @@
 ## Sudo Su
 ## adduser 'username'
 ## Enter Password
+## Enter Name and Info if needed
 
 ![](https://github.com/jbcastro/itc-136/blob/master/Screenshot%20from%202017-05-09%2014-41-21.png)
 
