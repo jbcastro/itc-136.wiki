@@ -7,6 +7,42 @@
 
 ![](https://github.com/jbcastro/itc-136/blob/master/Screenshot%20from%202017-05-09%2014-41-21.png)
 
+# Installing SSH
+
+## apt-get install vim
+
+![](https://github.com/jbcastro/itc-136/blob/master/cessh.png)
+
+## apt-get install openssh-server
+
+![](https://github.com/jbcastro/itc-136/blob/master/installssh.png)
+
+## cd etc/ssh
+
+## ls -ltra
+
+![](https://github.com/jbcastro/itc-136/blob/master/ls%20-ltra.png)
+
+## cp sshd_config sshd_config.orig
+
+![](https://raw.githubusercontent.com/jbcastro/itc-136/master/sshonfig.png)
+
+## vim sshd_config
+
+![](https://raw.githubusercontent.com/jbcastro/itc-136/master/vimsshco.png)
+
+## Change "#PasswordAuthentication yes" to "PasswordAuthentication yes"
+
+![](https://raw.githubusercontent.com/jbcastro/itc-136/master/passwordauth.png)
+
+##    pwd
+   ls -l
+ 
+  diff sshd_config sshd_config.orig
+
+systemctl restart sshd
+
+![](https://raw.githubusercontent.com/jbcastro/itc-136/master/pwdls-l.png)
 
 # Screenshots of SSH Connections
 
