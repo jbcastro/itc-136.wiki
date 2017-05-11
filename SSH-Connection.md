@@ -44,6 +44,8 @@
 
 ![](https://raw.githubusercontent.com/jbcastro/itc-136/master/pwdls-l.png)
 
+
+
 # Screenshots of SSH Connections
 
 ## ssh user1@172.31.83.158
@@ -57,3 +59,7 @@
 ## ssh john@172.31.83.138
 
 ![](https://github.com/jbcastro/itc-136/blob/master/Screenshot%20from%202017-05-09%2014-36-11.png)
+
+## From Putty
+
+![](https://raw.githubusercontent.com/jbcastro/itc-136/master/putty.png)
