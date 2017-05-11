@@ -36,11 +36,11 @@
 ![](https://raw.githubusercontent.com/jbcastro/itc-136/master/passwordauth.png)
 
 ##    pwd
-   ls -l
+ ##   ls -l
  
-  diff sshd_config sshd_config.orig
+##   diff sshd_config sshd_config.orig
 
-systemctl restart sshd
+## systemctl restart sshd
 
 ![](https://raw.githubusercontent.com/jbcastro/itc-136/master/pwdls-l.png)
 
