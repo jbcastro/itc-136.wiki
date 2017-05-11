@@ -1,1 +1,1 @@
-h
+The MIT license allows others to use my code, for free, however they seem fit but they must use their own terms and name when doing so. Essentially my code is a building block for someone working on their own project with anything done in addition to be under their own name, with the terms I use in their license. I provide my code without any liability or warranty.
