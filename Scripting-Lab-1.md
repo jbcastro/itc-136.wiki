@@ -37,6 +37,6 @@ Categories=Utility;Application;
 
 # Exectuable
 
-To make the script executable as a command put in the path: (as root copy to /usr/local/bin)
+To make the script executable as a command put in the path: (as root copy to /usr/local/bin) then chmod + x
 
 To make your .desktop file show up as an icon in your application menu in Unity, copy it (as root) to /usr/share/applications
