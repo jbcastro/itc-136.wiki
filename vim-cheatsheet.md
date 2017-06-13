@@ -9,6 +9,7 @@ delete
 ## <:w>
 
 writes without quitting
+
 ## <:q!>
 
 quits without writing
@@ -33,26 +34,26 @@ to end of the line
 
 to start a new line
 
-File
+# File
 
-## <gg>
+## gg
 
 top
 
-## <:$> 
+## :$ 
 
 bottom
 
-## <dd>
+## dd
 
 delete
-## <u>
+## u
 
 Undo
 
 
 
-## <esc>
+## esc
 
 to get to command mode
 
